@@ -98,22 +98,6 @@ Batch 802, an intensive hands-on program in Big Data Engineering.
 
 ---
 
-## 🎓 Certifications
-
-- Microsoft Data Engineer · Digital Egypt Pioneers Program (DEPI)
-- Building LLM Applications With Prompt Engineering
-- Business English Track · DEPI
-- Digital Egypt Cubs Initiative · Level 2
-
----
-
-## 📊 GitHub Activity
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=alaa-hanii&show_icons=true&count_private=true&hide_border=false&border_color=800020&bg_color=1A0A0F&title_color=C75B7A&icon_color=C75B7A&text_color=E8D5DA" alt="stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alaa-hanii&layout=compact&hide_border=false&border_color=800020&bg_color=1A0A0F&title_color=C75B7A&text_color=E8D5DA" alt="languages" />
-</p>
-
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=alaa-hanii&label=visitors&color=800020&style=flat-square" alt="visitors" />
 </p>
